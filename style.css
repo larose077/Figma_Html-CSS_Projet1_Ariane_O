@@ -1,0 +1,160 @@
+
+* {
+    flex-wrap: wrap;
+    font-family: sans-serif;
+}
+body {
+    background-color: #F1F1F1;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #2C3E50;
+    color: #FFFFFFAB;
+    padding: 0 50px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+nav a:hover {
+    border: 1px solid ;
+    border-radius: 10px;
+    padding: 4px;
+    color: #2C3E50;
+    background-color: white;
+    font-weight: bold;
+    transition: .2s;
+    box-shadow: 0 20px 10px 0 #3d5061;
+}
+
+.historique {
+    color: white;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.option:hover {
+    border: 1px solid;
+    border-radius: 10px;
+    padding: 4px;
+    color: white;
+    background-color: #607080;
+    font-weight: bold;
+    transition: .2s;
+    box-shadow: 0 20px 10px 0 #3d5061;
+}
+
+.sidebar > span > img {
+     margin-right: 20px; 
+}
+
+span.fil {
+    border: 1px solid gray;
+    border-radius: 5px;
+    background-color: white;
+    padding: 0 15px;
+    
+}
+
+.img_fil {
+    width: 15px;
+}
+
+.pseudo1 {
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid #DBDBDB;
+}
+
+.image1 {
+    border-radius: 100%;
+    margin: 15px;
+}
+
+.pseudo1_header {
+    display: flex;
+    justify-items: center;
+}
+
+.pseudo1 p {
+    color: rgb(90, 89, 89);
+    margin: 1rem;
+}
+.heading {
+    font-weight: bold;
+}
+ .pseudo1_text .time{
+    font-weight: lighter;
+    color: gray;
+    font-size: smaller;
+    padding-top: 100px;
+ }
+
+ .pseudo1_text {
+    margin: 15px 0 ;
+ }
+
+ .wallhaven {
+    max-width: 1000px; width: 100%;
+}
+
+ .likes_comments {
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid rgb(211, 210, 210);
+    padding: 10px 20px;
+    background-color: #FBFBFB;
+ }
+
+ .likes_comments span {
+    color: #BDBDBD;
+ }
+
+ .like_comment {
+    display: flex;
+    justify-items: center;
+    gap: 10px;
+ }
+ main {
+    display: grid;
+    grid-template-columns: 300px 1000px 380px;
+    gap: 4rem;
+    margin: 1.5rem 3rem;
+}
+
+.suggestion {
+    display: flex;
+    gap: 10px;
+}
+
+.name {
+    font-weight: bold;
+}
+
+.mutuals {
+    font-weight: lighter;
+    color: #000000A6;
+}
+
+.add_friend {
+    font-weight: lighter;
+    font-size: smaller;
+}
+
+.rectangle {
+    width: 92px;
+}
